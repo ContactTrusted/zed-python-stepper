@@ -1,0 +1,27 @@
+[
+  {
+    "label": "Run $ZED_FILENAME",
+    "command": "python3 -I -S \"$HOME/.local/share/zed-python-stepper/zed_python.py\" run",
+    "cwd": "$ZED_DIRNAME",
+    "save": "current",
+    "reveal": "no_focus",
+    "hide": "never",
+    "allow_concurrent_runs": true,
+    "show_command": false
+  },
+  {
+    "label": "Step lesson",
+    "command": "python3 -I -S \"$HOME/.local/share/zed-python-stepper/zed_python.py\" step",
+    "cwd": "$ZED_DIRNAME",
+    "save": "current",
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "Step lesson memory",
+    "command": "python3 -E -S -u \"$HOME/.local/share/zed-python-stepper/step_lesson.py\" --memory-view",
+    "save": "none",
+    "reveal": "always",
+    "hide": "never"
+  }
+]

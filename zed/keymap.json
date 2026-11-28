@@ -1,0 +1,15 @@
+[
+  {
+    "context": "os == macos > (Editor && mode == full && extension == py)",
+    "bindings": {
+      "cmd-r": ["task::Spawn", { "task_name": "Run $ZED_FILENAME" }],
+      "ctrl-alt-r": ["task::Spawn", { "task_name": "Step lesson" }]
+    }
+  },
+  {
+    "context": "Workspace && os == macos",
+    "bindings": {
+      "ctrl-alt-m": ["task::Spawn", { "task_name": "Step lesson memory" }]
+    }
+  }
+]

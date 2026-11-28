@@ -22,6 +22,8 @@ Press **Enter** to advance. In the example, the second time the pointer reaches 
 
 The integration uses Zed's built-in tasks and runs locally. You'll need Zed and Python 3.9 or later with the standard-library `curses` module. The supplied shortcuts are for macOS.
 
+If you'd like help from a coding agent, open this repository and ask: “Follow [AGENTS.md](AGENTS.md) to set up the stepper with my existing Zed settings, then check it with the playlist example.”
+
 1. From this repository, copy the three runtime files into the directory used by the tasks:
 
    ```sh

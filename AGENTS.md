@@ -1,6 +1,6 @@
 # Helping someone set up Python Stepper for Zed
 
-Use the [README setup instructions](README.md#use-it-in-zed) and the shipped [tasks](zed/tasks.json) and [shortcuts](zed/keymap.json). Start with the defaults. Adapt a path or shortcut when the user's setup calls for it.
+If someone points you here from Codex or Claude Code, do the setup on their behalf. Use an existing checkout if available. Otherwise clone `https://github.com/ContactTrusted/zed-python-stepper.git` into a new local folder. Run the [README setup instructions](README.md#use-it-in-zed) from the checkout root, using the shipped [tasks](zed/tasks.json) and [shortcuts](zed/keymap.json).
 
 ## Install alongside existing settings
 
@@ -17,4 +17,4 @@ Open this repository as a trusted workspace and focus [examples/playlist.py](exa
 - **A lesson cannot import a package.** Check which project folder is open and which environment the launcher will select. It checks the nearest marked `.venv` or `venv` from the file toward the workspace root. Use that environment to check the lesson's dependencies.
 - **The two views appear as tabs together.** Drag the Memory tab into the spare terminal split. Enter input and step in the Step lesson terminal.
 
-For command-line verification, use the README demo and test command. Report which paths and shortcuts were configured, what actually ran, and whether focus and pane placement were observed in Zed.
+For command-line verification, use the README demo and test command. Tell the learner which keys to press in their saved Python file and which pane accepts input. Summarize what you verified, including whether you observed shortcuts and pane placement inside Zed itself.

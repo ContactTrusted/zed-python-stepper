@@ -1,5 +1,11 @@
 # Python Stepper for Zed
 
+**Point your agent to [AGENTS.md](AGENTS.md) to set up Python Stepper in Zed.** If you're new to Python, copy this into Codex or Claude Code on your Mac:
+
+> Set up Python Stepper for Zed on my Mac. Follow https://github.com/ContactTrusted/zed-python-stepper/blob/main/AGENTS.md and get the project files if needed. Keep my existing Zed settings and shortcuts. Test it with the playlist example, then tell me which keys to press to run my own Python file, step forward, and go back.
+
+Prefer to install it yourself? Jump to [manual setup](#use-it-in-zed).
+
 A Python teaching tool for Zed that lets you move forward and backward through a recorded run and see when each variable changes.
 
 Zed is the best IDE. When I started learning Python in it, though, I opened the debugger and had no idea what to click. When I was learning Java, the IDE I used made it easy to follow a program one line at a time. Seeing the values change helped me understand what the code was doing. In Zed I kept wanting to go back one step and ask, “Wait, what was that variable before this line ran?”
@@ -21,8 +27,6 @@ Press **Enter** to advance. In the example, the second time the pointer reaches 
 ## Use it in Zed
 
 The integration uses Zed's built-in tasks and runs locally. You'll need Zed and Python 3.9 or later with the standard-library `curses` module. The supplied shortcuts are for macOS.
-
-If you'd like help from a coding agent, open this repository and ask: “Follow [AGENTS.md](AGENTS.md) to set up the stepper with my existing Zed settings, then check it with the playlist example.”
 
 1. From this repository, copy the three runtime files into the directory used by the tasks:
 

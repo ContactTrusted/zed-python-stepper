@@ -37,7 +37,7 @@ The integration uses Zed's built-in tasks and runs locally. You'll need Zed and 
 
 2. In Zed's command palette, open **zed: open tasks** and **zed: open keymap file**. Merge the entries from [tasks.json](zed/tasks.json) and [keymap.json](zed/keymap.json) into their respective arrays. Replace any task with the same label and preserve unrelated entries. If a shortcut already runs a different task, choose which binding to keep.
 3. Open a project folder you trust, then click inside a saved Python file. Press **⌘R** for ordinary output or **Control–Option–R** to start a lesson.
-4. To see variables and code in a separate terminal, focus the lesson terminal, press **⌘D** to split, then press **Control–Option–M** in the spare terminal. You can also choose **Step lesson memory** from the task picker. Drag its tab into the split you want if necessary. Click **Step lesson** to advance or enter input.
+4. To see variables and code in a separate terminal, focus the lesson terminal, press **⌘D** to split, then press **Control–Option–M** in the spare terminal. To open it by name, press **⌘⇧P**, choose **task: spawn**, then **Step lesson memory**. Drag its tab into the split you want if necessary. Click **Step lesson** to advance or enter input.
 
 Run and Step use the nearest `.venv` or `venv` from the file's folder up to the project root. With both names in the same folder, `.venv` wins. When there is no environment, they use the task's Python. A script's own third-party libraries belong in its environment. The helper itself uses the Python standard library.
 

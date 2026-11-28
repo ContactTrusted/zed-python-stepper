@@ -6,7 +6,7 @@ If someone points you here from Codex or Claude Code, do the setup on their beha
 
 - On macOS, check the Python available to Zed's terminal with `python3 --version` and `python3 -c "import curses"`. The helper requires Python 3.9 or later. The supplied configuration and release checks target macOS.
 - Keep the three Python files together in the directory named by the tasks. If the user wants another install location, update all three task commands and keep the helper paths quoted.
-- Merge only the relevant entries into the user's active Zed tasks and keymap files. Preserve existing tasks, bindings and comments. If a proposed shortcut is already in use, use Zed's task picker for the first check and let the user choose which binding to keep.
+- Merge only the relevant entries into the user's active Zed tasks and keymap files. Preserve existing tasks, bindings and comments. If a proposed shortcut is already in use, open the command palette and choose **task: spawn** for the first check and let the user choose which binding to keep.
 - Keep task labels and their keymap `task_name` values in sync, including the literal `Run $ZED_FILENAME`. Run and Step take the saved file from Zed's editor context.
 
 ## Check the setup
